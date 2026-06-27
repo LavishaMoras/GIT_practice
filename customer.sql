@@ -1,1 +1,1 @@
-select name, first_nme, last_name from customer;
+select *  from customer where id = 1;
