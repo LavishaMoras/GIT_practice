@@ -1,3 +1,2 @@
-select name, dept, email from customer;
-select *  from customer where id = 1;
+select name, dept, email, address from customer;
 
