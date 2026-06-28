@@ -1,1 +1,1 @@
-select * from products;
+select product_id, product_name, product_category from products where product_id = 5;
