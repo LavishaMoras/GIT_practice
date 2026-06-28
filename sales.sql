@@ -1,0 +1,1 @@
+select sale_id, name from sales where sale_id = 4;
