@@ -1,1 +1,2 @@
-select name, dept, email from customer;
+select name, dept, email, address from customer;
+
